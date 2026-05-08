@@ -6,6 +6,9 @@ colorTo: indigo
 sdk: static
 app_file: index.html
 pinned: false
+short_description: Public benchmark overview for AILL research
+fullWidth: true
+header: default
 ---
 
 # AILL Research
