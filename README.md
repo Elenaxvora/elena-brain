@@ -1,6 +1,6 @@
 ---
 title: AILL Research
-emoji: "🧠"
+emoji: 🧠
 colorFrom: blue
 colorTo: indigo
 sdk: static
