@@ -1,12 +1,12 @@
 ---
 title: Elena AILL Research
 emoji: 🧠
-colorFrom: teal
+colorFrom: green
 colorTo: gray
 sdk: static
 app_file: index.html
 pinned: false
-short_description: Evidence-first research on persistent memory, local learning and experimental language systems
+short_description: Evidence-first Elena AILL research archive
 fullWidth: true
 header: default
 tags:
